@@ -2,4 +2,4 @@ How does a pandemic spread across geographic regions? I apply spatial diffusion 
 
 More detailed description and analysis to follow shortly. 
 
-![image](https://www.dropbox.com/s/7v4t3d5ytj65n2i/combined-min.gif) 
+![image](https://user-images.githubusercontent.com/26789228/78155263-84ea5c00-743d-11ea-833c-e0a7de80f3a6.gif) 
